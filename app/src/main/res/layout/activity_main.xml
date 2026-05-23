@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="МОРСКОЙ БОЙ"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#37474F"
+        android:gravity="center"
+        android:padding="8dp" />
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ваш ход!"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="10dp"
+        android:background="#455A64"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="6dp" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="10dp">
+
+        <TextView
+            android:id="@+id/playerShipsInfo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Ваши: 8"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:padding="6dp"
+            android:background="#607D8B"
+            android:textColor="#FFFFFF"
+            android:layout_marginEnd="3dp" />
+
+        <TextView
+            android:id="@+id/computerShipsInfo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Врага: 8"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:padding="6dp"
+            android:background="#78909C"
+            android:textColor="#FFFFFF"
+            android:layout_marginStart="3dp" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ПОЛЕ ПРОТИВНИКА"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="4dp"
+        android:background="#546E7A"
+        android:textColor="#FFFFFF" />
+
+    <!-- Контейнер для центрирования поля компьютера -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <GridLayout
+            android:id="@+id/computerGrid"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="center"
+            android:columnCount="8"
+            android:rowCount="8"
+            android:alignmentMode="alignBounds"
+            android:columnOrderPreserved="true"
+            android:useDefaultMargins="false" />
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ВАШЕ ПОЛЕ"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="4dp"
+        android:background="#546E7A"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="8dp" />
+
+    <!-- Контейнер для центрирования поля игрока -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <GridLayout
+            android:id="@+id/playerGrid"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="center"
+            android:columnCount="8"
+            android:rowCount="8"
+            android:alignmentMode="alignBounds"
+            android:columnOrderPreserved="true"
+            android:useDefaultMargins="false" />
+    </FrameLayout>
+
+    <Button
+        android:id="@+id/resetButton"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:text="НОВАЯ ИГРА"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#607D8B" />
+
+</LinearLayout>
